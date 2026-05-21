@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kinnisvararalli</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="hero">
+      <div>
+        <p class="eyebrow">Eestikeelne 2D lauamäng</p>
+        <h1>Kinnisvararalli</h1>
+        <p class="subtitle">
+          Osta kinnistuid, maksa renti, väldi makse ja proovi mitte pankrotti minna.
+        </p>
+      </div>
+
+      <div class="hero-actions">
+        <button id="resetBtn" class="secondary-btn">Alusta uuesti</button>
+      </div>
+    </header>
+
+    <main class="game-layout">
+      <section class="board-section">
+        <div id="board" class="board"></div>
+      </section>
+
+      <aside class="side-panel">
+        <section class="panel card">
+          <h2>Mängu juhtimine</h2>
+
+          <div id="activePlayerBox" class="active-player-box"></div>
+
+          <div class="dice-box">
+            <div class="dice-label">Täringu tulemus</div>
+            <div id="diceResult" class="dice-result">-</div>
+          </div>
+
+          <button id="rollBtn" class="primary-btn">Viska täringut</button>
+          <button id="buyBtn" class="buy-btn hidden">Osta kinnistu</button>
+          <button id="endTurnBtn" class="secondary-btn hidden">Lõpeta käik</button>
+
+          <div id="messageBox" class="message-box">
+            Mäng algab. Esimesena käib Mängija 1.
+          </div>
+        </section>
+
+        <section class="panel card">
+          <h2>Mängijad</h2>
+          <div id="playersInfo" class="players-info"></div>
+        </section>
+
+        <section class="panel card">
+          <h2>Mängulogi</h2>
+          <div id="gameLog" class="game-log"></div>
+        </section>
+      </aside>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
